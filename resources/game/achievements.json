@@ -1,0 +1,756 @@
+[
+    {
+        "id": 0,
+        "awards": [
+            {
+                "required_value": 50,
+                "points": 50,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 3
+            },
+            {
+                "required_value": 200,
+                "points": 60,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 5
+            },
+            {
+                "required_value": 500,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "awards": [
+            {
+                "required_value": 1000,
+                "points": 60,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            },
+            {
+                "required_value": 10000,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 15
+            },
+            {
+                "required_value": 30000,
+                "points": 80,
+                "money": 0,
+                "real_money": 5,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "awards": [
+            {
+                "required_value": 50,
+                "points": 45,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 3
+            },
+            {
+                "required_value": 250,
+                "points": 60,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 5
+            },
+            {
+                "required_value": 600,
+                "points": 75,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "awards": [
+            {
+                "required_value": 50,
+                "points": 80,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 5
+            },
+            {
+                "required_value": 400,
+                "points": 90,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            },
+            {
+                "required_value": 1000,
+                "points": 100,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 20
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "awards": [
+            {
+                "required_value": 5,
+                "points": 60,
+                "money": 100,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 10,
+                "points": 70,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 15,
+                "points": 80,
+                "money": 200,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "awards": [
+            {
+                "required_value": 20,
+                "points": 60,
+                "money": 100,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 75,
+                "points": 65,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 5
+            },
+            {
+                "required_value": 200,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "awards": [
+            {
+                "required_value": 20,
+                "points": 60,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 3
+            },
+            {
+                "required_value": 100,
+                "points": 65,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 250,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "awards": [
+            {
+                "required_value": 25,
+                "points": 50,
+                "money": 50,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 80,
+                "points": 60,
+                "money": 100,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 200,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "awards": [
+            {
+                "required_value": 2,
+                "points": 70,
+                "money": 0,
+                "real_money": 1,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 4,
+                "points": 80,
+                "money": 0,
+                "real_money": 2,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 6,
+                "points": 90,
+                "money": 0,
+                "real_money": 3,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "awards": [
+            {
+                "required_value": 20,
+                "points": 60,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 50,
+                "points": 65,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 7
+            },
+            {
+                "required_value": 150,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 15
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "awards": [
+            {
+                "required_value": 50,
+                "points": 60,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 250,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            },
+            {
+                "required_value": 1000,
+                "points": 80,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 20
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "awards": [
+            {
+                "required_value": 1500,
+                "points": 50,
+                "money": 40,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 3500,
+                "points": 60,
+                "money": 80,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 8000,
+                "points": 70,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "awards": [
+            {
+                "required_value": 20,
+                "points": 50,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 3
+            },
+            {
+                "required_value": 100,
+                "points": 60,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 250,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "awards": [
+            {
+                "required_value": 15,
+                "points": 60,
+                "money": 75,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 40,
+                "points": 70,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 75,
+                "points": 80,
+                "money": 0,
+                "real_money": 3,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "awards": [
+            {
+                "required_value": 100,
+                "points": 45,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            },
+            {
+                "required_value": 350,
+                "points": 55,
+                "money": 0,
+                "real_money": 3,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 800,
+                "points": 65,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 20
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "awards": [
+            {
+                "required_value": 25,
+                "points": 45,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 3
+            },
+            {
+                "required_value": 100,
+                "points": 55,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 250,
+                "points": 65,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "awards": [
+            {
+                "required_value": 200,
+                "points": 50,
+                "money": 40,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 800,
+                "points": 55,
+                "money": 80,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 2000,
+                "points": 60,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "awards": [
+            {
+                "required_value": 10000,
+                "points": 50,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            },
+            {
+                "required_value": 25000,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 25
+            },
+            {
+                "required_value": 60000,
+                "points": 90,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 50
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "awards": [
+            {
+                "required_value": 100,
+                "points": 80,
+                "money": 0,
+                "real_money": 5,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 300,
+                "points": 100,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 40
+            },
+            {
+                "required_value": 800,
+                "points": 150,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 80
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "awards": [
+            {
+                "required_value": 100,
+                "points": 50,
+                "money": 50,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 250,
+                "points": 55,
+                "money": 100,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 1000,
+                "points": 60,
+                "money": 200,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "awards": [
+            {
+                "required_value": 10,
+                "points": 50,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 3
+            },
+            {
+                "required_value": 25,
+                "points": 60,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 6
+            },
+            {
+                "required_value": 50,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 12
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "awards": [
+            {
+                "required_value": 10,
+                "points": 40,
+                "money": 40,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 25,
+                "points": 50,
+                "money": 80,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 100,
+                "points": 60,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "awards": [
+            {
+                "required_value": 5,
+                "points": 40,
+                "money": 40,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 10,
+                "points": 50,
+                "money": 80,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 30,
+                "points": 60,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "awards": [
+            {
+                "required_value": 5,
+                "points": 100,
+                "money": 200,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 10,
+                "points": 150,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 20
+            },
+            {
+                "required_value": 20,
+                "points": 300,
+                "money": 0,
+                "real_money": 5,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "awards": [
+            {
+                "required_value": 30,
+                "points": 45,
+                "money": 50,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 80,
+                "points": 55,
+                "money": 100,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 200,
+                "points": 65,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "awards": [
+            {
+                "required_value": 15,
+                "points": 50,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 5
+            },
+            {
+                "required_value": 50,
+                "points": 60,
+                "money": 80,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 100,
+                "points": 70,
+                "money": 150,
+                "real_money": 0,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "awards": [
+            {
+                "required_value": 50,
+                "points": 60,
+                "money": 70,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 300,
+                "points": 70,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 800,
+                "points": 80,
+                "money": 0,
+                "real_money": 3,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "awards": [
+            {
+                "required_value": 5,
+                "points": 60,
+                "money": 80,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 20,
+                "points": 70,
+                "money": 0,
+                "real_money": 0,
+                "reaction_rate": 10
+            },
+            {
+                "required_value": 50,
+                "points": 80,
+                "money": 0,
+                "real_money": 3,
+                "reaction_rate": 0
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "awards": [
+            {
+                "required_value": 25,
+                "points": 60,
+                "money": 70,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 70,
+                "points": 65,
+                "money": 120,
+                "real_money": 0,
+                "reaction_rate": 0
+            },
+            {
+                "required_value": 150,
+                "points": 70,
+                "money": 0,
+                "real_money": 3,
+                "reaction_rate": 0
+            }
+        ]
+    }
+]

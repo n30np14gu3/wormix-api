@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Internal\AchievementController;
 use App\Http\Controllers\Internal\ArenaController;
 use App\Http\Controllers\Internal\HouseController;
 use App\Http\Controllers\Internal\InfoController;
@@ -61,7 +62,7 @@ Route::middleware(['internal-auth'])->group(function () {
         Route::post('downgrade_weapon', [UpgradeController::class, 'downgradeWeapon']);
     });
 
-    Route::prefix('achievements')->group(base_path('routes/internal/achievements_api.php'));
+    Route::post('achievements/sync_invested', [AchievementController::class, 'syncInvested']);
 
     Route::prefix('pvp')->group(base_path('routes/internal/pvp_api.php'));
 });

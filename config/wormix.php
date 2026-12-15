@@ -68,5 +68,8 @@ return [
             'real_money' => 0,
         ]
     ],
+    'achievements' => [
+        'points_per_reward' => 1000,
+    ],
     'vk_balance' => 10
 ];
