@@ -2,7 +2,7 @@
 
 ## Install
 ```shell
-composer require
+composer install
 php artisan key:generate
 php artisan migrate
 php artisan game:init
@@ -15,6 +15,8 @@ Base configuration is [wormix.php](./config/wormix.php)
 Postman API file is [wormix.postman_collection.json](./resources/api/wormix.postman_collection.json)
 
 ## Files in resources/game
+* [achievements.json](./resources/game/achievements.json) - achievement thresholds, points and currency awards
+* [achievement_bonus_items.json](./resources/game/achievement_bonus_items.json) - selectable achievement bonus items
 * [gifts.json](./resources/game/gifts.json) - login sequence gifts
 * [hats.json ](./resources/game/gifts.json)- array of game hats
 * [items.messages_ru.xml](./resources/game/items.messages_ru.xml) - canonical names of items

@@ -1,10 +1,12 @@
 <?php
 
+use App\Http\Controllers\Internal\AchievementController;
 use App\Http\Controllers\Internal\ArenaController;
 use App\Http\Controllers\Internal\HouseController;
 use App\Http\Controllers\Internal\InfoController;
 use App\Http\Controllers\Internal\InternalAccountController;
 use App\Http\Controllers\Internal\InternalLoginController;
+use App\Http\Controllers\Internal\LeaderboardController;
 use App\Http\Controllers\Internal\ResetController;
 use App\Http\Controllers\Internal\ShopController;
 use App\Http\Controllers\Internal\TeamController;
@@ -40,7 +42,8 @@ Route::middleware(['internal-auth'])->group(function () {
     });
 
     Route::prefix('info')->group(function () {
-        Route::post('rating', [InfoController::class, 'getRating']);
+        Route::post('rating', [LeaderboardController::class, 'getRating']);
+        Route::post('daily_rating', [LeaderboardController::class, 'getDailyRating']);
         Route::post('pumped_reaction', [InfoController::class, 'getPumpedReaction']);
     });
 
@@ -61,7 +64,7 @@ Route::middleware(['internal-auth'])->group(function () {
         Route::post('downgrade_weapon', [UpgradeController::class, 'downgradeWeapon']);
     });
 
-    Route::prefix('achievements')->group(base_path('routes/internal/achievements_api.php'));
+    Route::post('achievements/sync_invested', [AchievementController::class, 'syncInvested']);
 
     Route::prefix('pvp')->group(base_path('routes/internal/pvp_api.php'));
 });

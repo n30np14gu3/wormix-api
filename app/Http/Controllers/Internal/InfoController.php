@@ -10,11 +10,6 @@ use Illuminate\Http\Request;
 
 class InfoController extends Controller
 {
-    public function getRating()
-    {
-
-    }
-
     public function getPumpedReaction(GetWhoPumpedReactionRequest $request)
     {
         return new WhoPumpedReactionResult(

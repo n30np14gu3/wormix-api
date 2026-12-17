@@ -6,8 +6,10 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\Internal\Account\ResetAccountRequest;
 use App\Http\Requests\Internal\Account\ResetParametersRequest;
 use App\Http\Resources\Internal\Account\ResetParametersResult;
+use App\Models\Wormix\AchievementSession;
 use App\Models\Wormix\HouseAction;
 use App\Models\Wormix\LoginSequence;
+use App\Models\Wormix\UserAchievement;
 use App\Models\Wormix\UserBattleInfo;
 use App\Models\Wormix\UserProfile;
 use App\Models\Wormix\UserWeapon;
@@ -104,6 +106,14 @@ class ResetController extends Controller
                     ->pluck('id')
                     ->toArray()
             );
+
+            UserAchievement::query()
+                ->where('user_id', $request->json('internal_user_id'))
+                ->delete();
+
+            AchievementSession::query()
+                ->where('user_id', $request->json('internal_user_id'))
+                ->delete();
 
             DB::commit();
         }catch (\Exception $ex){

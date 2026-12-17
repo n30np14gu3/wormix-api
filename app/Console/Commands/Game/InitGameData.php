@@ -2,6 +2,8 @@
 
 namespace App\Console\Commands\Game;
 
+use App\Models\Wormix\Achievement;
+use App\Models\Wormix\AchievementBonusItem;
 use App\Models\Wormix\Craft;
 use App\Models\Wormix\DailyBonus;
 use App\Models\Wormix\Level;
@@ -347,6 +349,42 @@ class InitGameData extends Command
         }
     }
 
+    private function parseAchievements(): void
+    {
+        $this->info('Parsing achievements from achievements.json');
+        $achievementsPath = resource_path('game/achievements.json');
+        $bonusItemsPath = resource_path('game/achievement_bonus_items.json');
+
+        if (!File::exists($achievementsPath) || !File::exists($bonusItemsPath)) {
+            $this->error("Can't find achievements config in resources");
+            return;
+        }
+
+        $achievements = json_decode(File::get($achievementsPath), true, 512, JSON_THROW_ON_ERROR);
+        $bonusItems = json_decode(File::get($bonusItemsPath), true, 512, JSON_THROW_ON_ERROR);
+
+        DB::transaction(function () use ($achievements, $bonusItems) {
+            foreach ($achievements as $achievement) {
+                Achievement::query()->updateOrCreate(
+                    ['achievement_id' => $achievement['id']],
+                    ['awards' => $achievement['awards']]
+                );
+            }
+
+            foreach ($bonusItems as $bonusItem) {
+                AchievementBonusItem::query()->updateOrCreate(
+                    ['item_id' => $bonusItem['item_id']],
+                    [
+                        'level' => $bonusItem['level'],
+                        'position' => $bonusItem['position'],
+                    ]
+                );
+            }
+        });
+
+        $this->info('Added '.count($achievements).' achievements and '.count($bonusItems).' bonus items');
+    }
+
     /**
      * Execute the console command.
      */
@@ -369,6 +407,8 @@ class InitGameData extends Command
         $this->parseMissions();
 
         $this->parseCraft();
+
+        $this->parseAchievements();
 
         $this->info('SETUP IS COMPLETED');
     }

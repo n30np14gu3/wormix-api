@@ -2,8 +2,10 @@
 
 namespace App\Models;
 
+use App\Models\Wormix\AchievementSession;
 use App\Models\Wormix\HouseAction;
 use App\Models\Wormix\LoginSequence;
+use App\Models\Wormix\UserAchievement;
 use App\Models\Wormix\UserBattleInfo;
 use App\Models\Wormix\UserProfile;
 use App\Models\Wormix\WormData;
@@ -25,6 +27,8 @@ use Laravel\Sanctum\HasApiTokens;
  * @property UserSocialData social_data
  * @property UserBattleInfo battle_info
  * @property LoginSequence login_sequence
+ * @property AchievementSession|null achievement_session
+ * @property \Illuminate\Database\Eloquent\Collection<int, UserAchievement> achievements
  */
 #[ObservedBy(UserObserver::class)]
 class User extends Authenticatable
@@ -72,5 +76,15 @@ class User extends Authenticatable
     public function house_actions() : HasMany
     {
         return $this->hasMany(HouseAction::class, 'to_user_id', 'id');
+    }
+
+    public function achievement_session(): HasOne
+    {
+        return $this->hasOne(AchievementSession::class);
+    }
+
+    public function achievements(): HasMany
+    {
+        return $this->hasMany(UserAchievement::class);
     }
 }

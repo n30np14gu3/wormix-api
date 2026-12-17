@@ -22,7 +22,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'ability' => CheckForAnyAbility::class,
             'auth' => \App\Http\Middleware\ApiAuth::class,
             'internal-auth' => \App\Http\Middleware\InternalAuth::class,
-            'internal-request' => \App\Http\Middleware\InternalRequest::class
+            'internal-request' => \App\Http\Middleware\InternalRequest::class,
+            'achievements-auth' => \App\Http\Middleware\AchievementsAuth::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
