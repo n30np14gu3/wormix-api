@@ -71,5 +71,28 @@ return [
     'achievements' => [
         'points_per_reward' => 1000,
     ],
+    'pvp' => [
+        'rating_leagues' => [0, 1000, 3000, 5000, 10000],
+        'wagers' => [
+            15 => [
+                'award' => 12,
+                'min_level' => 4,
+                'rating_multiplier' => 1.0,
+                'requires_team' => false,
+            ],
+            50 => [
+                'award' => 40,
+                'min_level' => 11,
+                'rating_multiplier' => 1.1,
+                'requires_team' => false,
+            ],
+            300 => [
+                'award' => 240,
+                'min_level' => 21,
+                'rating_multiplier' => 1.25,
+                'requires_team' => true,
+            ],
+        ],
+    ],
     'vk_balance' => 10
 ];
